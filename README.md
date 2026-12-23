@@ -49,21 +49,6 @@ gcc pay_server.c -o pay_server
 
 客户端顶部的 `PAY_SERVER_IP` / `PAY_SERVER_PORT` 指向支付服务器地址；板端运行需要 framebuffer + evdev 触摸设备（无需 X11 / Wayland）。
 
-## 截图
-
-| 主界面 | 选座（已售置灰） |
-|:---:|:---:|
-| ![主界面](https://github.com/user-attachments/assets/5c2d326f-4072-47b2-bf7b-c98258488ebe) | ![选座](https://github.com/user-attachments/assets/34aafb0e-e733-4bea-8e10-4bf70aa3cd9d) |
-
-| 卖品 | 支付成功 |
-|:---:|:---:|
-| ![卖品](https://github.com/user-attachments/assets/0d8e2873-bf46-44b2-bcee-81f5981f18ee) | ![支付](https://github.com/user-attachments/assets/7df8e57b-4839-44d8-a335-a3fde9ffb73a) |
-
-
-| 充值 | 订单 |
-|:---:|:---:|
-| ![充值](https://github.com/user-attachments/assets/ff094438-c8e5-4a0e-ae58-d7cd980d132b) | ![订单](https://github.com/user-attachments/assets/16f45783-0de9-4198-a09a-d1e46f693902) |
-
 <details>
 <summary>更多：配置说明与通信协议</summary>
 
