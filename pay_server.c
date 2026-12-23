@@ -1,5 +1,5 @@
 /* 
- * 电影票自助售票机 —— 云端支付/充值服务器
+ * 电影票自助售票机 —— 支付/充值服务器（独立进程，TCP 文本协议）
  *
  * 配合客户端 UI/ui_event_tmp.c 里的 charge1cloud() 使用。
  *
@@ -20,12 +20,12 @@
  * 各售票机注册的账号会通过 SYNC 备份到 server_accounts.txt（每行 "用户名 密码"），
  * 其他板子用 ACCS 拉取后即可在本机登录已注册过的账号，实现多机共享账号。
  *
- * 编译运行（在云服务器上）：
+ * 编译运行（在 PC / 局域网主机上）：
  *   gcc pay_server.c -o pay_server
  *   ./pay_server            # 默认监听 8888 端口
  *   ./pay_server 9000       # 或指定端口
  *
- * 客户端那边把 ui_event_tmp.c 顶部的 PAY_SERVER_IP 改成这台服务器的 IP、
+ * 客户端那边把 UI/ui_event.c 顶部的 PAY_SERVER_IP 改成这台主机的 IP、
  * PAY_SERVER_PORT 改成对应端口即可。
  */
 
